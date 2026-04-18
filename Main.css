@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarala:wght@400;700&display=swap');
+
+/* 1. Global & Layout Base */
+body, html {
+    font-family: 'Sarala', sans-serif;
+    background-color: #e12981; /* Primary Magenta Background */
+    margin-top: 20px;
+}
+
+.auto-style1 {
+    width: 100%;
+}
+
+.carriage-tabs {
+    margin: 8px 0;
+}
+
+.carriage-tab {
+    margin-right: 6px;
+}
+
+
+.custom-select-wrapper {
+    margin: 15px 0;
+    font-family: 'Sarala', sans-serif;
+    color: #ffffff;
+}
+
+.custom-select {
+    position: relative;
+    display: inline-block;
+    width: 250px;
+}
+
+
+.custom-select option:hover {
+    background-color: #660b37:
+}
+
+.custom-select select {
+    width: 100%;
+    padding: 10px 15px;
+    font-family: 'Sarala', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    background-color: #880e49; /* Burgundy Accent */
+    border: 2px solid #880e49;
+    border-radius: 12px;
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.custom-select select:hover {
+    background-color: #a0155a;
+    border-color: #ffffff;
+}
+
+.custom-select select:focus {
+    border-color: #ffffff;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+}
+
+.dropdown-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    color: #880e49;
+}
+
+/* 3. Action Buttons */
+.btn {
+    font-family: 'Sarala', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background-color: #880e49;
+    color: #ffffff;
+    border: 3.25px solid #880e49;
+    display: inline-block;
+    outline: none;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: #ffffff;
+    border-color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn:active {
+    transform: translateY(0);
+    background-color: #ffffff;
+    color: #880e49;
+}
+
+/* 4. Carriage Grid System */
+.carriage {
+    display: grid;
+    grid-template-columns: repeat(10, 75px);
+    grid-template-rows: 75px 75px 45px 75px 75px;
+    gap: 8px;
+    width: 100%;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.aisle {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    height: 45px;
+}
+
+.seat {
+    cursor: pointer;
+    display: block;
+    width: 75px;
+    height: 75px;
+    position: relative;
+}
+
+/* 5. Table Cell Formatting */
+.btn-cell {
+    text-align: right;
+    vertical-align: top;
+    padding-right: 10px;
+    padding-top: 35px;
+}
+
+.list-cell {
+    text-align: left;
+    vertical-align: middle;
+    padding-left: 10px;
+}
+
+.title-cell {
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color:white;
+}
+
+.seat svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.2s;
+}
+
+.seat svg text {
+    text-anchor: end;
+    dominant-baseline: middle;
+}
+
+.hidden-check {
+    display: none;
+}
+
+
+.svg .cls-1, .svg .cls-3 {
+    fill: #880e49;
+    stroke: #880e49;
+    opacity: 1;
+    font-family: 'Sarala', sans-serif;
+    font-weight: 400;
+}
+
+.svg .cls-3 {
+    letter-spacing: 2px;
+}
+
+.svg .cls-2 {
+    stroke: #880e49;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 3.25px;
+}
+
+.seat:has(input:checked) .svg .cls-1,
+.seat:has(input:checked) .svg .cls-3 {
+    fill: #ffffff;
+    stroke: #ffffff;
+    opacity: 1;
+}
+
+.seat:has(input:checked) .svg .cls-2 {
+    stroke: #ffffff;
+    opacity: 1;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 3.25px;
+}
